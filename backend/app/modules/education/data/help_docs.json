@@ -1,0 +1,62 @@
+[
+  {
+    "doc_type": "policy",
+    "title": "Admissions & Enrollment Policy",
+    "content": "Free courses allow instant open enrollment with no prerequisites. Paid courses include full syllabus access and a 14-day full refund window if less than 25% of the course has been completed.",
+    "access_level": "public"
+  },
+  {
+    "doc_type": "help",
+    "title": "Certificates & Grading Scale",
+    "content": "Completion certificates are issued automatically once course progress reaches 100% and all graded assignments average at least 70% (C- or higher). Letter grades map as: A (90-100), B (80-89), C (70-79).",
+    "access_level": "public"
+  },
+  {
+    "doc_type": "policy",
+    "title": "Academic Integrity Guidelines",
+    "content": "AI tutors and study assistants provide Socratic hints, concept explanations, and practice quizzes. Students must submit their own original solutions for graded labs and exams.",
+    "access_level": "public"
+  },
+  {
+    "doc_type": "help",
+    "title": "Dropping Courses & Re-Enrollment",
+    "content": "You can drop an enrolled course at any time from the Student Portal. Dropping a course preserves your past grade records, and you may re-enroll later from the course page.",
+    "access_level": "public"
+  },
+  {
+    "doc_type": "help",
+    "title": "Assignment Deadlines & Extensions",
+    "content": "Upcoming assignment due dates for all active enrollments appear in the Student Portal Deadlines panel. Contact your course instructor before the deadline if you require a medical or emergency extension.",
+    "access_level": "public"
+  },
+  {
+    "doc_type": "help",
+    "title": "Using the Study Notes Library",
+    "content": "Students can create private study notes for personal revision or publish public notes to help classmates. You can filter notes by course and edit or delete your own notes anytime.",
+    "access_level": "public"
+  },
+  {
+    "doc_type": "policy",
+    "title": "Scholarships & Financial Aid",
+    "content": "Lumina Academy offers 50% tuition waivers on paid intermediate and advanced tracks for verified university students and educators. Foundational beginner tracks are free for everyone.",
+    "access_level": "public"
+  },
+  {
+    "doc_type": "help",
+    "title": "Prerequisites & Skill Levels",
+    "content": "Beginner courses require no prior coding experience. Intermediate courses assume basic Python or web fundamentals. Advanced courses (such as SEC-301) recommend prior API and database familiarity.",
+    "access_level": "public"
+  },
+  {
+    "doc_type": "policy",
+    "title": "Student Data & FERPA Privacy",
+    "content": "Student grades, enrollment history, and private study notes are strictly scoped to your authenticated account and are never exposed to other learners.",
+    "access_level": "public"
+  },
+  {
+    "doc_type": "help",
+    "title": "About Lumina Academy",
+    "content": "Lumina Academy provides structured, practitioner-led courses across Computer Science, Data Science, Web Development, Cybersecurity, and Cloud Engineering.",
+    "access_level": "public"
+  }
+]

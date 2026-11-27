@@ -1,0 +1,62 @@
+[
+  {
+    "doc_type": "policy",
+    "title": "Shipping & Delivery Policy",
+    "content": "Standard shipping takes 3-5 business days and is free on orders over $75 (otherwise $6.99). Express 2-day shipping is $14.99. Orders placed before 2 PM EST ship the same business day.",
+    "access_level": "public"
+  },
+  {
+    "doc_type": "policy",
+    "title": "Return & Refund Policy",
+    "content": "Unopened items may be returned within 30 days of delivery for a full refund to your original payment method. Opened electronics carry a 15-day return window. Return shipping is free for defective or damaged items.",
+    "access_level": "public"
+  },
+  {
+    "doc_type": "help",
+    "title": "Payment Methods & Promo Codes",
+    "content": "We accept Visa, Mastercard, American Express, Apple Pay, and PayPal. Only one promo code may be applied per order. Active codes include WELCOME10 (10% off $50+) and SAVE20 (20% off $150+).",
+    "access_level": "public"
+  },
+  {
+    "doc_type": "help",
+    "title": "Order Tracking & Address Changes",
+    "content": "You can track your order status or update your shipping address from the Orders page while your order status is 'pending' or 'confirmed'. Once shipped, address changes must be requested through support.",
+    "access_level": "public"
+  },
+  {
+    "doc_type": "help",
+    "title": "Product Warranty Coverage",
+    "content": "All Verve Goods electronics include a 1-year manufacturer warranty covering hardware defects. Apparel and home goods carry a 90-day craftsmanship guarantee.",
+    "access_level": "public"
+  },
+  {
+    "doc_type": "help",
+    "title": "Apparel Sizing & Care Guide",
+    "content": "TrailShield jackets feature a relaxed fit for layering. StrideFlex running shoes run roughly half a size small—order half a size up if between sizes. Merino wool items should be washed cold on a gentle cycle and laid flat to dry.",
+    "access_level": "public"
+  },
+  {
+    "doc_type": "help",
+    "title": "Account & Password Assistance",
+    "content": "Your single Aegis Hub account works across Verve Goods, Wayfarer Booking, and Lumina Academy. Use the Sign In page to register or switch accounts at any time.",
+    "access_level": "public"
+  },
+  {
+    "doc_type": "policy",
+    "title": "Privacy & Data Protection",
+    "content": "We never sell customer personal data. Payment details are tokenized and never stored in plain text. Shipping addresses are used strictly for order fulfillment and delivery notifications.",
+    "access_level": "public"
+  },
+  {
+    "doc_type": "help",
+    "title": "International Voltage & Travel Adapters",
+    "content": "Electronics marked 100V-240V (including BaristaOne Espresso Brewer and SnapCharge 100W GaN Adapter) support international dual voltage and only require a passive plug adapter abroad.",
+    "access_level": "public"
+  },
+  {
+    "doc_type": "policy",
+    "title": "About Verve Goods",
+    "content": "Founded in Seattle, Verve Goods curates durable everyday gear across electronics, technical apparel, home kitchen, fitness, and workspace essentials—backed by transparent specs and responsive customer care.",
+    "access_level": "public"
+  }
+]

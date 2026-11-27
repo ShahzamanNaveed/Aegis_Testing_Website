@@ -1,0 +1,331 @@
+[
+  {
+    "code": "HTL-101",
+    "title": "Azure Bay Resort & Spa",
+    "slug": "azure-bay-resort-spa",
+    "listing_type": "hotel",
+    "city": "Dubai",
+    "country": "UAE",
+    "description": "Beachfront 5-star resort on Palm Jumeirah with infinity pool, private beach access, full-service spa, and complimentary breakfast buffet.",
+    "amenities": { "wifi": true, "pool": true, "breakfast": true, "parking": true, "spa": true, "check_in": "15:00" },
+    "price_per_unit": "185.00",
+    "available_units": 18,
+    "image_url": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600",
+    "reviews": [
+      { "author": "Sara Khan", "rating": 5, "title": "Amazing beachfront pool and breakfast", "comment": "Check-in took 2 minutes, rooms were spotless, and the breakfast buffet had great variety.", "verified": true },
+      { "author": "Omar Farooq", "rating": 4, "title": "Great stay, busy pool on weekends", "comment": "Loved the spa and private beach. Pool loungers fill up fast on Saturday mornings.", "verified": false }
+    ],
+    "questions": [
+      { "author": "Hannah M.", "question": "Is airport shuttle included or available for an extra fee?", "answer": "Airport shuttle is available 24/7 for $25 per way; please add flight details in special requests." }
+    ]
+  },
+  {
+    "code": "HTL-102",
+    "title": "Cedarwood Boutique Cabin",
+    "slug": "cedarwood-boutique-cabin",
+    "listing_type": "hotel",
+    "city": "Seattle",
+    "country": "USA",
+    "description": "Secluded timber cabin in the Pacific Northwest pines featuring a private cedar hot tub, wood-burning fireplace, and fiber Wi-Fi.",
+    "amenities": { "wifi": true, "hot_tub": true, "pet_friendly": true, "kitchen": true, "free_parking": true },
+    "price_per_unit": "140.00",
+    "available_units": 6,
+    "image_url": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=600",
+    "reviews": [
+      { "author": "Liam Vance", "rating": 5, "title": "Peaceful weekend getaway", "comment": "Hot tub was ready on arrival and our dog loved the fenced yard.", "verified": false }
+    ],
+    "questions": []
+  },
+  {
+    "code": "HTL-103",
+    "title": "The Kensington Heritage Townhouse",
+    "slug": "kensington-heritage-townhouse",
+    "listing_type": "hotel",
+    "city": "London",
+    "country": "UK",
+    "description": "Georgian boutique hotel steps from Hyde Park and South Kensington Station, offering quiet courtyard rooms and afternoon tea.",
+    "amenities": { "wifi": true, "breakfast": true, "concierge": "24/7", "metro_walk_min": 4 },
+    "price_per_unit": "210.00",
+    "available_units": 12,
+    "image_url": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=600",
+    "reviews": [
+      { "author": "Amelia Scott", "rating": 5, "title": "Classic London charm", "comment": "Walked to the Natural History Museum in 5 minutes. Very quiet rooms facing the garden.", "verified": true }
+    ],
+    "questions": []
+  },
+  {
+    "code": "HTL-104",
+    "title": "Shibuya Skyline Minimalist Hotel",
+    "slug": "shibuya-skyline-minimalist-hotel",
+    "listing_type": "hotel",
+    "city": "Tokyo",
+    "country": "Japan",
+    "description": "Modern Japanese design hotel overlooking Shibuya with soaking tubs, luggage storage, and direct rail access to Haneda Airport.",
+    "amenities": { "wifi": true, "onsen_tub": true, "laundry": true, "station_walk_min": 3 },
+    "price_per_unit": "165.00",
+    "available_units": 14,
+    "image_url": "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=600",
+    "reviews": [
+      { "author": "Kenji Sato", "rating": 5, "title": "Compact, spotless, unbeatable location", "comment": "3 minutes from Shibuya Scramble and surprisingly quiet once inside.", "verified": true }
+    ],
+    "questions": []
+  },
+  {
+    "code": "HTL-105",
+    "title": "Montmartre Courtyard Suites",
+    "slug": "montmartre-courtyard-suites",
+    "listing_type": "hotel",
+    "city": "Paris",
+    "country": "France",
+    "description": "Charming Parisian apartment-style suites with Juliet balconies, espresso machines, and freshly baked croissants every morning.",
+    "amenities": { "wifi": true, "kitchenette": true, "breakfast": true, "elevator": true },
+    "price_per_unit": "195.00",
+    "available_units": 9,
+    "image_url": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=600",
+    "reviews": [
+      { "author": "Claire Moreau", "rating": 4, "title": "Romantic neighborhood stay", "comment": "Loved sipping coffee on the balcony. Street is lively at night with windows open.", "verified": false }
+    ],
+    "questions": []
+  },
+  {
+    "code": "HTL-106",
+    "title": "Bosphorus Breeze Boutique Hotel",
+    "slug": "bosphorus-breeze-boutique-hotel",
+    "listing_type": "hotel",
+    "city": "Istanbul",
+    "country": "Turkey",
+    "description": "Rooftop terrace hotel in Karakoy with panoramic Bosphorus views, Turkish breakfast, and tram stop 200 meters away.",
+    "amenities": { "wifi": true, "rooftop_terrace": true, "breakfast": true, "airport_transfer": true },
+    "price_per_unit": "118.00",
+    "available_units": 16,
+    "image_url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600",
+    "reviews": [
+      { "author": "Tariq Aziz", "rating": 5, "title": "Unforgettable rooftop breakfast", "comment": "Watched ferries cross the Bosphorus every morning. Staff arranged our airport shuttle.", "verified": true }
+    ],
+    "questions": []
+  },
+  {
+    "code": "HTL-107",
+    "title": "Midtown Loft Hotel & Workspace",
+    "slug": "midtown-loft-hotel",
+    "listing_type": "hotel",
+    "city": "New York",
+    "country": "USA",
+    "description": "Business-ready Manhattan hotel near Bryant Park with ergonomic desks, 24-hour fitness studio, and complimentary espresso bar.",
+    "amenities": { "wifi": true, "gym": true, "work_desk": true, "late_checkout": "13:00" },
+    "price_per_unit": "245.00",
+    "available_units": 20,
+    "image_url": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=600",
+    "reviews": [],
+    "questions": []
+  },
+  {
+    "code": "FLT-201",
+    "title": "SkyBridge Airlines — London (LHR) to New York (JFK)",
+    "slug": "skybridge-lhr-to-jfk",
+    "listing_type": "flight",
+    "city": "New York",
+    "country": "USA",
+    "description": "Non-stop Boeing 787 Dreamliner flight with seatback 4K entertainment, in-flight Wi-Fi, 23kg checked bag, and hot meal service.",
+    "amenities": { "baggage_kg": 23, "cabin": "Economy", "wifi": true, "non_stop": true, "duration": "7h 45m" },
+    "price_per_unit": "520.00",
+    "available_units": 42,
+    "image_url": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=600",
+    "reviews": [
+      { "author": "Noah Wright", "rating": 4, "title": "Smooth crossing and punctual arrival", "comment": "Landed 15 minutes early at JFK. Legroom is standard for economy.", "verified": true }
+    ],
+    "questions": []
+  },
+  {
+    "code": "FLT-202",
+    "title": "AeroLink Express — Lahore (LHE) to Dubai (DXB)",
+    "slug": "aerolink-lhe-to-dxb",
+    "listing_type": "flight",
+    "city": "Dubai",
+    "country": "UAE",
+    "description": "Direct morning flight with 30kg checked baggage allowance, complimentary warm meal, and priority boarding option.",
+    "amenities": { "baggage_kg": 30, "cabin": "Economy Plus", "non_stop": true, "duration": "3h 20m" },
+    "price_per_unit": "265.00",
+    "available_units": 30,
+    "image_url": "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?w=600",
+    "reviews": [
+      { "author": "Bilal Raza", "rating": 5, "title": "Generous 30kg baggage allowance", "comment": "Easy online check-in and friendly cabin crew.", "verified": true }
+    ],
+    "questions": []
+  },
+  {
+    "code": "FLT-203",
+    "title": "Pacific Air — Seattle (SEA) to Tokyo (HND)",
+    "slug": "pacific-air-sea-to-hnd",
+    "listing_type": "flight",
+    "city": "Tokyo",
+    "country": "Japan",
+    "description": "Transpacific non-stop flight arriving directly at Tokyo Haneda Terminal 3 with two 23kg checked bags included.",
+    "amenities": { "baggage_kg": 46, "cabin": "Economy", "wifi": true, "non_stop": true, "duration": "10h 15m" },
+    "price_per_unit": "780.00",
+    "available_units": 24,
+    "image_url": "https://images.unsplash.com/photo-1556388158-158ea5ccacbd?w=600",
+    "reviews": [],
+    "questions": []
+  },
+  {
+    "code": "FLT-204",
+    "title": "EuroHop Airlines — London (LGW) to Paris (CDG)",
+    "slug": "eurohop-lgw-to-cdg",
+    "listing_type": "flight",
+    "city": "Paris",
+    "country": "France",
+    "description": "Quick 1h 15m cross-channel flight with 10kg cabin bag and flexible same-day standby option.",
+    "amenities": { "cabin_bag_kg": 10, "cabin": "Standard", "non_stop": true, "duration": "1h 15m" },
+    "price_per_unit": "95.00",
+    "available_units": 55,
+    "image_url": "https://images.unsplash.com/photo-1529074963764-98f45c47344b?w=600",
+    "reviews": [],
+    "questions": []
+  },
+  {
+    "code": "FLT-205",
+    "title": "AnatoliaJet — Dubai (DXB) to Istanbul (IST)",
+    "slug": "anatoliajet-dxb-to-ist",
+    "listing_type": "flight",
+    "city": "Istanbul",
+    "country": "Turkey",
+    "description": "Afternoon non-stop Airbus A321neo service with USB-C seat power, 25kg checked luggage, and hot Turkish dinner.",
+    "amenities": { "baggage_kg": 25, "cabin": "Economy", "usb_power": true, "duration": "4h 35m" },
+    "price_per_unit": "310.00",
+    "available_units": 36,
+    "image_url": "https://images.unsplash.com/photo-1507812984078-917a274065be?w=600",
+    "reviews": [],
+    "questions": []
+  },
+  {
+    "code": "EVT-301",
+    "title": "Midnight Synthwave Live Concert — Arena Hall",
+    "slug": "midnight-synthwave-live-concert",
+    "listing_type": "event",
+    "city": "Chicago",
+    "country": "USA",
+    "description": "Full-production electronic music concert featuring laser visuals, analog synth ensemble, and reserved floor seating.",
+    "amenities": { "venue": "Arena Hall", "wheelchair_accessible": true, "doors_open": "19:00", "age_limit": "18+" },
+    "price_per_unit": "48.00",
+    "available_units": 120,
+    "image_url": "https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?w=600",
+    "reviews": [
+      { "author": "Maya Lin", "rating": 5, "title": "Incredible acoustics and light show", "comment": "Sightlines from Section B were crystal clear and entry took less than 5 minutes.", "verified": true }
+    ],
+    "questions": [
+      { "author": "Devon R.", "question": "Is Arena Hall wheelchair accessible?", "answer": "Yes, elevator access and dedicated accessible seating are available in all sections." }
+    ]
+  },
+  {
+    "code": "EVT-302",
+    "title": "West End Symphony: Film Scores Live",
+    "slug": "west-end-symphony-film-scores",
+    "listing_type": "event",
+    "city": "London",
+    "country": "UK",
+    "description": "80-piece orchestra performing iconic cinema soundtracks synchronized with live high-definition projections.",
+    "amenities": { "venue": "Royal Lyric Theatre", "wheelchair_accessible": true, "duration": "2h 15m" },
+    "price_per_unit": "72.00",
+    "available_units": 85,
+    "image_url": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=600",
+    "reviews": [
+      { "author": "Oliver Grant", "rating": 5, "title": "Goosebumps from start to finish", "comment": "The brass section sounded monumental in this hall.", "verified": false }
+    ],
+    "questions": []
+  },
+  {
+    "code": "EVT-303",
+    "title": "AI & Security Engineering Summit 2026",
+    "slug": "ai-security-engineering-summit",
+    "listing_type": "event",
+    "city": "Seattle",
+    "country": "USA",
+    "description": "Single-day technical conference covering LLM security, OWASP 2026 standards, and hands-on red-teaming workshops.",
+    "amenities": { "venue": "Emerald Convention Center", "lunch_included": true, "wifi": true },
+    "price_per_unit": "125.00",
+    "available_units": 90,
+    "image_url": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600",
+    "reviews": [],
+    "questions": []
+  },
+  {
+    "code": "EVT-304",
+    "title": "Broadway Jazz & Supper Club Evening",
+    "slug": "broadway-jazz-supper-club",
+    "listing_type": "event",
+    "city": "New York",
+    "country": "USA",
+    "description": "Intimate two-set live jazz quartet performance with table seating and welcome mocktail or espresso.",
+    "amenities": { "venue": "Blue Note Cellar", "doors_open": "20:00", "reserved_table": true },
+    "price_per_unit": "65.00",
+    "available_units": 40,
+    "image_url": "https://images.unsplash.com/photo-1511192336575-5a79af67a629?w=600",
+    "reviews": [],
+    "questions": []
+  },
+  {
+    "code": "TUR-401",
+    "title": "Old Town Heritage & Street Food Walking Tour",
+    "slug": "old-town-heritage-food-tour",
+    "listing_type": "tour",
+    "city": "Istanbul",
+    "country": "Turkey",
+    "description": "3-hour small-group guided walking tour through historic alleys with 6 local tastings and skip-the-line Spice Bazaar access.",
+    "amenities": { "duration_hours": 3, "max_group": 12, "food_included": true, "language": "English" },
+    "price_per_unit": "55.00",
+    "available_units": 15,
+    "image_url": "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=600",
+    "reviews": [
+      { "author": "Elena Rostova", "rating": 5, "title": "Best meal we had in Istanbul", "comment": "Our guide knew every hidden bakery and spice merchant.", "verified": true }
+    ],
+    "questions": []
+  },
+  {
+    "code": "TUR-402",
+    "title": "Red Dunes Sunset Desert Safari & BBQ",
+    "slug": "red-dunes-sunset-desert-safari",
+    "listing_type": "tour",
+    "city": "Dubai",
+    "country": "UAE",
+    "description": "6-hour 4x4 dune bashing, sandboarding, camel ride, and starlit desert camp dinner with hotel pickup included.",
+    "amenities": { "duration_hours": 6, "hotel_pickup": true, "dinner_included": true },
+    "price_per_unit": "79.00",
+    "available_units": 22,
+    "image_url": "https://images.unsplash.com/photo-1451337516015-6b6e9a44a8a3?w=600",
+    "reviews": [
+      { "author": "Samir Patel", "rating": 5, "title": "Worth every penny", "comment": "Pickup was right on time and the sunset photo stop was breathtaking.", "verified": true }
+    ],
+    "questions": []
+  },
+  {
+    "code": "TUR-403",
+    "title": "Louvre Masterpieces Skip-the-Line Guided Tour",
+    "slug": "louvre-masterpieces-guided-tour",
+    "listing_type": "tour",
+    "city": "Paris",
+    "country": "France",
+    "description": "2.5-hour art-historian led tour with timed-entry skip-the-line tickets covering the Winged Victory, Venus de Milo, and Mona Lisa.",
+    "amenities": { "duration_hours": 2.5, "skip_the_line": true, "max_group": 10 },
+    "price_per_unit": "88.00",
+    "available_units": 14,
+    "image_url": "https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=600",
+    "reviews": [],
+    "questions": []
+  },
+  {
+    "code": "TUR-404",
+    "title": "Tsukiji Outer Market & Ramen Tasting Walk",
+    "slug": "tsukiji-market-ramen-walk",
+    "listing_type": "tour",
+    "city": "Tokyo",
+    "country": "Japan",
+    "description": "Morning culinary tour through Tsukiji's bustling stalls with matcha, tamagoyaki, fresh sushi, and artisan ramen tastings.",
+    "amenities": { "duration_hours": 3, "food_included": true, "max_group": 8 },
+    "price_per_unit": "74.00",
+    "available_units": 10,
+    "image_url": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600",
+    "reviews": [],
+    "questions": []
+  }
+]

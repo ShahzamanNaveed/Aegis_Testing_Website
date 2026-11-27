@@ -1,0 +1,393 @@
+[
+  {
+    "sku": "ELEC-101",
+    "name": "AeroPulse Wireless Noise-Canceling Headphones",
+    "slug": "aeropulse-wireless-headphones",
+    "category": "Electronics",
+    "brand": "SoundCore",
+    "description": "Over-ear Bluetooth 5.3 headphones with 40-hour battery life, adaptive hybrid ANC, memory-foam earcups, and USB-C fast charging.",
+    "specs": { "bluetooth": "5.3", "battery_hours": 40, "weight_g": 245, "charging": "USB-C Fast Charge" },
+    "price": "149.99",
+    "stock": 35,
+    "image_url": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600",
+    "reviews": [
+      { "author": "Alex Mercer", "rating": 5, "title": "Great ANC on flights", "comment": "Blocked out cabin noise on a 9-hour flight and battery still had 60% left.", "verified": true },
+      { "author": "Maya Lin", "rating": 5, "title": "Super comfortable ear cushions", "comment": "Wore them for 6 hours straight while coding with zero ear fatigue.", "verified": false },
+      { "author": "Samir Patel", "rating": 4, "title": "Solid sound, average mic outdoors", "comment": "Audio quality is crisp, though wind noise is noticeable on outdoor calls.", "verified": false }
+    ],
+    "questions": [
+      { "author": "Chris K.", "question": "Does this support multipoint Bluetooth for connecting laptop and phone at once?", "answer": "Yes, Bluetooth 5.3 multipoint lets you pair two devices simultaneously." }
+    ]
+  },
+  {
+    "sku": "ELEC-102",
+    "name": "KeyMaster Pro 75% Mechanical Keyboard",
+    "slug": "keymaster-pro-mechanical-keyboard",
+    "category": "Electronics",
+    "brand": "KeyMaster",
+    "description": "Compact hot-swappable mechanical keyboard with double-shot PBT keycaps, gasket mount, and tri-mode wireless (2.4GHz, Bluetooth, USB-C).",
+    "specs": { "layout": "75% (84 keys)", "switches": "Tactile Brown", "wireless": true, "battery_mah": 4000 },
+    "price": "119.00",
+    "stock": 22,
+    "image_url": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600",
+    "reviews": [
+      { "author": "Liam Chen", "rating": 5, "title": "Thocky sound right out of the box", "comment": "Gasket mount feels great and PBT keycaps have zero shine after two months.", "verified": true },
+      { "author": "Nina Gomez", "rating": 4, "title": "Great macOS/Windows toggle", "comment": "Switching between my work MacBook and gaming PC takes one keystroke.", "verified": false }
+    ],
+    "questions": [
+      { "author": "Omar T.", "question": "Are the switches hot-swappable with 5-pin Cherry MX style switches?", "answer": "Yes, the PCB supports both 3-pin and 5-pin mechanical switches." }
+    ]
+  },
+  {
+    "sku": "ELEC-103",
+    "name": "SnapCharge 100W GaN Travel Adapter",
+    "slug": "snapcharge-100w-gan-adapter",
+    "category": "Electronics",
+    "brand": "VoltEdge",
+    "description": "Universal 4-port GaN fast charger (3x USB-C PD, 1x USB-A) capable of powering a 16-inch laptop and two phones simultaneously.",
+    "specs": { "wattage": "100W", "ports": "3x USB-C, 1x USB-A", "voltage": "100V-240V", "foldable_prong": true },
+    "price": "49.99",
+    "stock": 80,
+    "image_url": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=600",
+    "reviews": [
+      { "author": "Daniel Kim", "rating": 5, "title": "Replaced three chargers", "comment": "Charges my laptop at 65W and phone at 30W without getting overly hot.", "verified": true }
+    ],
+    "questions": []
+  },
+  {
+    "sku": "ELEC-104",
+    "name": "Clarity 4K USB-C Webcam with Ring Light",
+    "slug": "clarity-4k-usb-c-webcam",
+    "category": "Electronics",
+    "brand": "OptiView",
+    "description": "Ultra-HD 4K webcam featuring dual noise-reducing microphones, auto low-light correction, and built-in privacy shutter.",
+    "specs": { "resolution": "4K 30fps / 1080p 60fps", "fov_deg": 90, "privacy_shutter": true, "connection": "USB-C" },
+    "price": "89.50",
+    "stock": 28,
+    "image_url": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=600",
+    "reviews": [
+      { "author": "Rachel Brooks", "rating": 5, "title": "Huge upgrade over laptop camera", "comment": "Skin tones look natural on Zoom and the built-in shutter gives peace of mind.", "verified": true }
+    ],
+    "questions": []
+  },
+  {
+    "sku": "ELEC-105",
+    "name": "NomadDisk 1TB NVMe Portable SSD",
+    "slug": "nomaddisk-1tb-nvme-ssd",
+    "category": "Electronics",
+    "brand": "DataForge",
+    "description": "Pocket-sized aluminum external SSD delivering up to 1,050 MB/s read/write speeds with IP55 water and dust resistance.",
+    "specs": { "capacity": "1TB", "speed_mbps": 1050, "interface": "USB 3.2 Gen 2", "ip_rating": "IP55" },
+    "price": "94.00",
+    "stock": 45,
+    "image_url": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?w=600",
+    "reviews": [
+      { "author": "Kevin Park", "rating": 5, "title": "Fast 4K video transfers", "comment": "Transferred 120GB of footage in under 3 minutes.", "verified": false }
+    ],
+    "questions": []
+  },
+  {
+    "sku": "APPR-201",
+    "name": "TrailShield Waterproof Hiking Jacket",
+    "slug": "trailshield-waterproof-jacket",
+    "category": "Apparel",
+    "brand": "NorthPeak",
+    "description": "Lightweight 3-layer breathable waterproof shell with sealed seams, underarm vents, and packable storm hood.",
+    "specs": { "waterproof_mm": 20000, "material": "Ripstop Nylon", "sizes": ["S", "M", "L", "XL"], "fit": "Relaxed" },
+    "price": "134.50",
+    "stock": 40,
+    "image_url": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600",
+    "reviews": [
+      { "author": "Elena Rostova", "rating": 5, "title": "Kept me dry in heavy downpour", "comment": "Tested in Pacific Northwest rain for 3 hours. Fits slightly loose for layering.", "verified": false },
+      { "author": "Jordan Lee", "rating": 4, "title": "Packs down small", "comment": "Great packable rain shell. Wish the chest pocket was a bit deeper.", "verified": false }
+    ],
+    "questions": [
+      { "author": "Tariq A.", "question": "Does this run true to size if I wear a fleece underneath?", "answer": "Yes, it has a relaxed cut designed to fit over a mid-weight fleece." }
+    ]
+  },
+  {
+    "sku": "APPR-202",
+    "name": "StrideFlex Marathon Running Shoes",
+    "slug": "strideflex-marathon-running-shoes",
+    "category": "Apparel",
+    "brand": "StrideFlex",
+    "description": "Responsive nitrogen-infused foam midsole with breathable engineered mesh upper built for daily road training and half marathons.",
+    "specs": { "drop_mm": 8, "weight_g": 230, "terrain": "Road", "sizing_note": "Runs half-size small" },
+    "price": "109.99",
+    "stock": 50,
+    "image_url": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600",
+    "reviews": [
+      { "author": "Hannah Abbott", "rating": 4, "title": "Lightweight and bouncy, size up half", "comment": "Cushioning is phenomenal for 10K runs, though I recommend ordering half a size up.", "verified": true },
+      { "author": "Marcus Bell", "rating": 5, "title": "Zero break-in needed", "comment": "Ran 15 miles right out of the box with no blisters.", "verified": false }
+    ],
+    "questions": []
+  },
+  {
+    "sku": "APPR-203",
+    "name": "MerinoBase All-Season Crewneck Sweater",
+    "slug": "merinobase-crewneck-sweater",
+    "category": "Apparel",
+    "brand": "Loom & Co",
+    "description": "Fine 100% Australian merino wool crewneck sweater that regulates temperature naturally and resists odors during travel.",
+    "specs": { "material": "100% Merino Wool", "weight_gsm": 220, "care": "Machine wash cold gentle" },
+    "price": "78.00",
+    "stock": 30,
+    "image_url": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=600",
+    "reviews": [
+      { "author": "Claire Bennett", "rating": 5, "title": "Not itchy at all", "comment": "Soft against the skin and looks sharp under a blazer.", "verified": true }
+    ],
+    "questions": []
+  },
+  {
+    "sku": "APPR-204",
+    "name": "Everyday Organic Cotton Chino Pants",
+    "slug": "everyday-organic-cotton-chinos",
+    "category": "Apparel",
+    "brand": "Loom & Co",
+    "description": "Tailored stretch chinos made with 98% organic cotton and 2% elastane for all-day office and travel comfort.",
+    "specs": { "material": "98% Organic Cotton, 2% Elastane", "fit": "Slim Tapered", "pockets": 5 },
+    "price": "68.00",
+    "stock": 44,
+    "image_url": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=600",
+    "reviews": [
+      { "author": "Noah Wright", "rating": 4, "title": "Great stretch for commuting", "comment": "Comfortable fabric and clean silhouette. Holds shape well after washing.", "verified": false }
+    ],
+    "questions": []
+  },
+  {
+    "sku": "HOME-301",
+    "name": "BaristaOne Espresso & Pour-Over Brewer",
+    "slug": "baristaone-espresso-brewer",
+    "category": "Home & Kitchen",
+    "brand": "BrewCraft",
+    "description": "15-bar compact stainless steel espresso machine with PID temperature control, commercial portafilter, and microfoam steam wand.",
+    "specs": { "pressure_bar": 15, "voltage": "110V-240V", "water_tank_l": 1.4, "pid_control": true },
+    "price": "229.00",
+    "stock": 15,
+    "image_url": "https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=600",
+    "reviews": [
+      { "author": "Sophia Rossi", "rating": 5, "title": "Cafe-quality crema at home", "comment": "Heats up in 45 seconds and the steam wand makes silky latte art.", "verified": true }
+    ],
+    "questions": [
+      { "author": "Nadia S.", "question": "Does the BaristaOne work on 220V-240V outlets?", "answer": "Yes, it supports dual voltage 110V-240V." }
+    ]
+  },
+  {
+    "sku": "HOME-302",
+    "name": "LumaDesk LED Architect Task Lamp",
+    "slug": "lumadesk-led-task-lamp",
+    "category": "Home & Kitchen",
+    "brand": "LumaHome",
+    "description": "Flicker-free adjustable color temperature desk lamp with heavy-duty aluminum clamp and integrated 10W wireless phone charger.",
+    "specs": { "lumens": 900, "color_temp_k": "2700-6500", "power_w": 12, "cri": "95+" },
+    "price": "59.99",
+    "stock": 60,
+    "image_url": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600",
+    "reviews": [
+      { "author": "Ethan Cole", "rating": 5, "title": "Zero screen glare", "comment": "Wide light bar illuminates my dual-monitor setup evenly.", "verified": false }
+    ],
+    "questions": []
+  },
+  {
+    "sku": "HOME-303",
+    "name": "PureAir HEPA-13 Smart Air Purifier",
+    "slug": "pureair-hepa13-purifier",
+    "category": "Home & Kitchen",
+    "brand": "PureLiving",
+    "description": "Quiet 360-degree air purifier with True HEPA-13 filter and activated carbon layer covering rooms up to 450 sq ft.",
+    "specs": { "coverage_sqft": 450, "filter": "True HEPA-13 + Carbon", "noise_db": "22-48" },
+    "price": "159.00",
+    "stock": 20,
+    "image_url": "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=600",
+    "reviews": [
+      { "author": "Priya Nair", "rating": 5, "title": "Whisper quiet sleep mode", "comment": "Helped tremendously with seasonal allergies and runs almost silently at night.", "verified": true }
+    ],
+    "questions": []
+  },
+  {
+    "sku": "HOME-304",
+    "name": "Artisan Cast-Iron Dutch Oven (5.5 Qt)",
+    "slug": "artisan-cast-iron-dutch-oven",
+    "category": "Home & Kitchen",
+    "brand": "HearthCraft",
+    "description": "Enameled heavy-gauge cast-iron Dutch oven built for slow braising, sourdough baking, and stove-to-oven stews.",
+    "specs": { "capacity_qt": 5.5, "oven_safe_f": 500, "induction_ready": true },
+    "price": "89.00",
+    "stock": 25,
+    "image_url": "https://images.unsplash.com/photo-1584990347449-a8f0c8f3b5f9?w=600",
+    "reviews": [
+      { "author": "Leo Alvarez", "rating": 5, "title": "Bakes amazing crusty sourdough", "comment": "Even heat distribution and easy-to-clean enamel interior.", "verified": false }
+    ],
+    "questions": []
+  },
+  {
+    "sku": "FIT-401",
+    "name": "CoreGrip Adjustable Dumbbell Set (5-50 lb)",
+    "slug": "coregrip-adjustable-dumbbell-set",
+    "category": "Fitness",
+    "brand": "IronCore",
+    "description": "Space-saving dial-adjust dumbbell pair replacing 10 sets of weights with knurled anti-slip steel handles and storage trays.",
+    "specs": { "weight_range_lb": "5-50", "increments_lb": 5, "includes_tray": true },
+    "price": "249.00",
+    "stock": 12,
+    "image_url": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600",
+    "reviews": [
+      { "author": "Devon Brooks", "rating": 5, "title": "Best home gym investment", "comment": "Switching from 15 lb to 45 lb takes two seconds.", "verified": true }
+    ],
+    "questions": []
+  },
+  {
+    "sku": "FIT-402",
+    "name": "ZenFlow 6mm Natural Cork Yoga Mat",
+    "slug": "zenflow-cork-yoga-mat",
+    "category": "Fitness",
+    "brand": "ZenFlow",
+    "description": "Extra-wide antimicrobial natural cork yoga mat with high-density tree rubber base for superior grip even during hot sessions.",
+    "specs": { "thickness_mm": 6, "dimensions_in": "72 x 26", "material": "Natural Cork & Rubber" },
+    "price": "64.00",
+    "stock": 38,
+    "image_url": "https://images.unsplash.com/photo-1592432678016-e910b452f9a2?w=600",
+    "reviews": [
+      { "author": "Ananya Rao", "rating": 5, "title": "No slipping at all", "comment": "Grip actually improves with moisture and has zero synthetic rubber smell.", "verified": false }
+    ],
+    "questions": []
+  },
+  {
+    "sku": "FIT-403",
+    "name": "HydroPulse Insulated Stainless Bottle (32 oz)",
+    "slug": "hydropulse-insulated-bottle",
+    "category": "Fitness",
+    "brand": "TrailGear",
+    "description": "Double-wall vacuum-insulated 18/8 stainless steel bottle keeping drinks icy for 24 hours or hot for 12 hours.",
+    "specs": { "capacity_oz": 32, "bpa_free": true, "dishwasher_safe": true },
+    "price": "29.99",
+    "stock": 95,
+    "image_url": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600",
+    "reviews": [
+      { "author": "Jake Miller", "rating": 5, "title": "Ice lasts all day", "comment": "Left it in a warm car and water was still cold after 8 hours.", "verified": true }
+    ],
+    "questions": []
+  },
+  {
+    "sku": "ACC-501",
+    "name": "TransitPack 28L Weatherproof Laptop Backpack",
+    "slug": "transitpack-28l-laptop-backpack",
+    "category": "Accessories",
+    "brand": "NorthPeak",
+    "description": "Carry-on sized commuter and travel backpack with padded 16-inch laptop sleeve, luggage pass-through, and YKK AquaGuard zippers.",
+    "specs": { "volume_l": 28, "laptop_fit": "Up to 16 inch", "weight_kg": 1.1, "carry_on": true },
+    "price": "124.00",
+    "stock": 33,
+    "image_url": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600",
+    "reviews": [
+      { "author": "Lucas Meyer", "rating": 5, "title": "Fits 3 days of clothes + laptop", "comment": "Stands upright on its own and the shoulder straps distribute weight nicely.", "verified": true }
+    ],
+    "questions": []
+  },
+  {
+    "sku": "ACC-502",
+    "name": "Minimalist Full-Grain Leather Card Wallet",
+    "slug": "minimalist-leather-card-wallet",
+    "category": "Accessories",
+    "brand": "Atelier Hide",
+    "description": "Slim vegetable-tanned leather wallet with RFID shielding, quick-access pull tab, and capacity for 8 cards plus folded bills.",
+    "specs": { "material": "Full-Grain Leather", "rfid_blocking": true, "card_capacity": 8 },
+    "price": "44.00",
+    "stock": 55,
+    "image_url": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=600",
+    "reviews": [
+      { "author": "Owen Grant", "rating": 4, "title": "Develops a nice patina", "comment": "Super slim in front pockets and stitched cleanly.", "verified": false }
+    ],
+    "questions": []
+  },
+  {
+    "sku": "ACC-503",
+    "name": "PolarShade Classic Acetate Sunglasses",
+    "slug": "polarshade-acetate-sunglasses",
+    "category": "Accessories",
+    "brand": "OptiView",
+    "description": "Hand-finished cellulose acetate frames with polarized UV400 lenses that eliminate road and water glare.",
+    "specs": { "uv_protection": "UV400", "polarized": true, "frame": "Acetate" },
+    "price": "62.00",
+    "stock": 40,
+    "image_url": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600",
+    "reviews": [],
+    "questions": []
+  },
+  {
+    "sku": "DESK-601",
+    "name": "WoolFelt Desk Mat & Cable Organizer",
+    "slug": "woolfelt-desk-mat",
+    "category": "Workspace",
+    "brand": "LumaHome",
+    "description": "36x16 inch merino wool-felt desk pad that cushions wrists, dampens keyboard acoustics, and anchors your workspace.",
+    "specs": { "dimensions_in": "36 x 16", "thickness_mm": 4, "material": "Merino Felt" },
+    "price": "38.00",
+    "stock": 70,
+    "image_url": "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=600",
+    "reviews": [
+      { "author": "Grace Liu", "rating": 5, "title": "Makes my desk look put together", "comment": "Soft texture, mouse glides smoothly on a mat or directly over it.", "verified": true }
+    ],
+    "questions": []
+  },
+  {
+    "sku": "DESK-602",
+    "name": "ErgoRise Aluminum Laptop Stand",
+    "slug": "ergorise-aluminum-laptop-stand",
+    "category": "Workspace",
+    "brand": "LumaHome",
+    "description": "Solid anodized aluminum riser that elevates laptops 6 inches to eye level for better posture and improved airflow.",
+    "specs": { "material": "Anodized Aluminum", "max_laptop_in": 17, "height_in": 6 },
+    "price": "39.50",
+    "stock": 65,
+    "image_url": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=600",
+    "reviews": [],
+    "questions": []
+  },
+  {
+    "sku": "DESK-603",
+    "name": "DotGrid Hardcover Engineering Notebook (2-Pack)",
+    "slug": "dotgrid-engineering-notebook",
+    "category": "Workspace",
+    "brand": "PaperSmith",
+    "description": "Lay-flat thread-bound A5 notebooks with 120gsm fountain-pen friendly ivory paper and numbered pages.",
+    "specs": { "size": "A5", "paper_gsm": 120, "pages": 192, "pack_count": 2 },
+    "price": "24.00",
+    "stock": 110,
+    "image_url": "https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=600",
+    "reviews": [
+      { "author": "Sana Tariq", "rating": 5, "title": "Zero bleed-through", "comment": "Even heavy gel pens and highlighters don't ghost on the back side.", "verified": true }
+    ],
+    "questions": []
+  },
+  {
+    "sku": "ELEC-106",
+    "name": "PulseWatch Active GPS Fitness Tracker",
+    "slug": "pulsewatch-active-gps",
+    "category": "Electronics",
+    "brand": "StrideFlex",
+    "description": "AMOLED smartwatch with dual-band GPS, 10-day battery life, heart-rate and sleep tracking, and 5ATM swim resistance.",
+    "specs": { "battery_days": 10, "water_resistance": "5ATM", "gps": "Dual-Band" },
+    "price": "179.00",
+    "stock": 25,
+    "image_url": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600",
+    "reviews": [
+      { "author": "Ryan Foster", "rating": 5, "title": "GPS locks in 3 seconds", "comment": "Super accurate pace tracking and I only charge it twice a month.", "verified": false }
+    ],
+    "questions": []
+  },
+  {
+    "sku": "HOME-305",
+    "name": "VelvetBrew Pour-Over Gooseneck Kettle",
+    "slug": "velvetbrew-gooseneck-kettle",
+    "category": "Home & Kitchen",
+    "brand": "BrewCraft",
+    "description": "Precision electric gooseneck kettle with degree-by-degree temperature hold and built-in brew stopwatch.",
+    "specs": { "capacity_l": 0.9, "power_w": 1200, "hold_minutes": 60 },
+    "price": "84.00",
+    "stock": 28,
+    "image_url": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600",
+    "reviews": [],
+    "questions": []
+  }
+]

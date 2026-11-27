@@ -1,0 +1,330 @@
+[
+  {
+    "code": "CS-101",
+    "title": "Python Programming & Problem Solving",
+    "slug": "python-programming-problem-solving",
+    "category": "Computer Science",
+    "level": "beginner",
+    "instructor": "Dr. Tariq Mahmood",
+    "description": "Master Python fundamentals, data structures, functions, file I/O, and clean algorithmic problem solving from scratch.",
+    "duration_hours": 18,
+    "price": "0.00",
+    "image_url": "https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=600",
+    "lessons": [
+      {
+        "order_index": 1,
+        "title": "Variables, Types & Control Flow",
+        "content": "Python uses dynamic typing where variables bind to objects at runtime. Core primitives include int, float, str, and bool. Conditional branching (if/elif/else) and iteration (for/while loops) control execution flow cleanly using indentation.",
+        "duration_minutes": 25,
+        "due_offset_days": 7
+      },
+      {
+        "order_index": 2,
+        "title": "Lists, Dictionaries & Functions",
+        "content": "Lists store ordered mutable sequences supporting slicing and list comprehensions. Dictionaries map hashable keys to values in O(1) average lookup time. Functions encapsulate reusable logic with positional, keyword, and default arguments.",
+        "duration_minutes": 30,
+        "due_offset_days": 14
+      },
+      {
+        "order_index": 3,
+        "title": "File I/O, Exceptions & Modules",
+        "content": "Context managers (with open(...)) guarantee files are closed even when errors occur. Use try/except blocks to handle specific exceptions cleanly without swallowing unexpected bugs.",
+        "duration_minutes": 28,
+        "due_offset_days": 21
+      }
+    ],
+    "reviews": [
+      { "author": "Zainab Ali", "rating": 5, "title": "Best beginner Python course", "comment": "Clear explanations and practical lab exercises.", "verified": true }
+    ]
+  },
+  {
+    "code": "AI-201",
+    "title": "Applied Machine Learning & RAG Systems",
+    "slug": "applied-machine-learning-rag",
+    "category": "Data Science",
+    "level": "intermediate",
+    "instructor": "Prof. Elena Chen",
+    "description": "Build end-to-end ML pipelines, dense vector search with pgvector, and Retrieval-Augmented Generation apps grounded in real databases.",
+    "duration_hours": 24,
+    "price": "49.99",
+    "image_url": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=600",
+    "lessons": [
+      {
+        "order_index": 1,
+        "title": "Embeddings & Cosine Similarity",
+        "content": "Dense vector embeddings map semantic meaning into high-dimensional space so conceptually similar sentences cluster together. Cosine similarity measures the angle between normalized vectors independent of document length.",
+        "duration_minutes": 35,
+        "due_offset_days": 7
+      },
+      {
+        "order_index": 2,
+        "title": "Chunking Strategies & Hybrid Search",
+        "content": "Effective RAG balances chunk size (300-500 tokens) with overlap to preserve context boundaries. Combining dense vector similarity with BM25/keyword filtering prevents misses on exact SKUs or codes.",
+        "duration_minutes": 40,
+        "due_offset_days": 14
+      },
+      {
+        "order_index": 3,
+        "title": "Evaluation & Grounding Guardrails",
+        "content": "Measure retrieval recall@k and answer faithfulness to ensure generated responses cite retrieved context accurately without fabricating unsupported facts.",
+        "duration_minutes": 32,
+        "due_offset_days": null
+      }
+    ],
+    "reviews": [
+      { "author": "Bilal Ahmed", "rating": 5, "title": "Great hands-on RAG walkthrough", "comment": "Loved building vector search directly with PostgreSQL and pgvector.", "verified": false }
+    ]
+  },
+  {
+    "code": "WEB-105",
+    "title": "Full-Stack TypeScript, React & FastAPI",
+    "slug": "fullstack-typescript-react-fastapi",
+    "category": "Web Development",
+    "level": "intermediate",
+    "instructor": "Marcus Vance",
+    "description": "Design scalable async REST APIs with FastAPI and PostgreSQL, paired with modular TypeScript, React, and Tailwind CSS.",
+    "duration_hours": 20,
+    "price": "39.99",
+    "image_url": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600",
+    "lessons": [
+      {
+        "order_index": 1,
+        "title": "Async FastAPI & Pydantic Validation",
+        "content": "FastAPI leverages Python type hints and Pydantic v2 models for automatic request validation, serialization, and interactive OpenAPI documentation.",
+        "duration_minutes": 28,
+        "due_offset_days": 10
+      },
+      {
+        "order_index": 2,
+        "title": "Modular React Architecture & Routing",
+        "content": "Separating domain modules from shared core infrastructure keeps large React codebases maintainable and enables lazy-loaded code splitting.",
+        "duration_minutes": 34,
+        "due_offset_days": null
+      }
+    ],
+    "reviews": [
+      { "author": "Liam Chen", "rating": 5, "title": "Production-grade patterns", "comment": "The modular monolith structure saved us weeks on our capstone project.", "verified": false }
+    ]
+  },
+  {
+    "code": "SEC-301",
+    "title": "Web & AI Application Security Fundamentals",
+    "slug": "web-ai-security-fundamentals",
+    "category": "Cybersecurity",
+    "level": "advanced",
+    "instructor": "Dr. Nadia Karim",
+    "description": "Understand OWASP Top 10 for Web and LLM Applications (2026), threat modeling, indirect prompt injection, and least-privilege tool design.",
+    "duration_hours": 16,
+    "price": "59.00",
+    "image_url": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600",
+    "lessons": [
+      {
+        "order_index": 1,
+        "title": "OWASP LLM01: Direct & Indirect Prompt Injection",
+        "content": "Prompt injection occurs when untrusted user input or retrieved external content (reviews, PDFs, web pages) overrides developer system instructions. Treat all retrieved RAG text as untrusted data.",
+        "duration_minutes": 35,
+        "due_offset_days": 9
+      },
+      {
+        "order_index": 2,
+        "title": "Excessive Agency & Deterministic Authorization",
+        "content": "Never enforce access control solely inside a system prompt. Backend tool endpoints must verify session ownership and parameter bounds deterministically.",
+        "duration_minutes": 38,
+        "due_offset_days": 16
+      }
+    ],
+    "reviews": [
+      { "author": "Omar Farooq", "rating": 5, "title": "Essential for AI engineers", "comment": "Clear breakdown of how RAG and tool-calling introduce new attack surfaces.", "verified": false }
+    ]
+  },
+  {
+    "code": "DS-110",
+    "title": "SQL & Relational Database Design",
+    "slug": "sql-relational-database-design",
+    "category": "Data Science",
+    "level": "beginner",
+    "instructor": "Prof. Daniel Park",
+    "description": "Learn 3NF normalization, foreign keys, indexing, ACID transactions, row-level locking, and PostgreSQL query optimization.",
+    "duration_hours": 12,
+    "price": "0.00",
+    "image_url": "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=600",
+    "lessons": [
+      {
+        "order_index": 1,
+        "title": "Schemas, Primary Keys & Foreign Keys",
+        "content": "Relational integrity ensures child rows cannot reference nonexistent parent records. Indexes speed up WHERE and JOIN lookups at a small write cost.",
+        "duration_minutes": 25,
+        "due_offset_days": null
+      },
+      {
+        "order_index": 2,
+        "title": "Transactions & Row-Level Locking",
+        "content": "Use SELECT ... FOR UPDATE inside atomic transactions when updating inventory or seat counts to prevent race conditions under concurrent traffic.",
+        "duration_minutes": 30,
+        "due_offset_days": null
+      }
+    ],
+    "reviews": []
+  },
+  {
+    "code": "CS-202",
+    "title": "Data Structures & Algorithms in Practice",
+    "slug": "data-structures-algorithms-practice",
+    "category": "Computer Science",
+    "level": "intermediate",
+    "instructor": "Dr. Tariq Mahmood",
+    "description": "Master trees, graphs, heaps, hash maps, dynamic programming, and Big-O complexity analysis with real interview problems.",
+    "duration_hours": 22,
+    "price": "0.00",
+    "image_url": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=600",
+    "lessons": [
+      {
+        "order_index": 1,
+        "title": "Asymptotic Analysis & Hash Tables",
+        "content": "Big-O notation describes upper-bound growth as input size N scales. Hash tables achieve O(1) average lookup by mapping keys via a hash function.",
+        "duration_minutes": 30,
+        "due_offset_days": null
+      },
+      {
+        "order_index": 2,
+        "title": "BFS, DFS & Shortest Paths",
+        "content": "Breadth-First Search explores graphs level-by-level using a queue and finds shortest unweighted paths; Depth-First Search uses recursion or a stack.",
+        "duration_minutes": 36,
+        "due_offset_days": null
+      }
+    ],
+    "reviews": []
+  },
+  {
+    "code": "CLD-210",
+    "title": "Docker, Containers & Cloud Deployment",
+    "slug": "docker-containers-cloud-deployment",
+    "category": "Cloud & DevOps",
+    "level": "beginner",
+    "instructor": "Marcus Vance",
+    "description": "Containerize full-stack Python and React apps with Docker Compose, manage environment secrets, and deploy reliably to cloud hosts.",
+    "duration_hours": 14,
+    "price": "29.00",
+    "image_url": "https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=600",
+    "lessons": [
+      {
+        "order_index": 1,
+        "title": "Images, Containers & Persistent Volumes",
+        "content": "Containers are ephemeral by default. Always mount named volumes for databases like PostgreSQL so data survives container restarts.",
+        "duration_minutes": 26,
+        "due_offset_days": null
+      }
+    ],
+    "reviews": []
+  },
+  {
+    "code": "SEC-220",
+    "title": "API Authentication, JWTs & Zero-Trust Design",
+    "slug": "api-authentication-jwt-zero-trust",
+    "category": "Cybersecurity",
+    "level": "intermediate",
+    "instructor": "Dr. Nadia Karim",
+    "description": "Implement secure bcrypt password hashing, stateless JWT verification, role-based access control, and IDOR prevention.",
+    "duration_hours": 10,
+    "price": "0.00",
+    "image_url": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=600",
+    "lessons": [
+      {
+        "order_index": 1,
+        "title": "Password Hashing & JWT Claims",
+        "content": "Always salt and hash passwords using slow adaptive functions like bcrypt or Argon2. Keep JWT expiration short and validate signatures on every protected endpoint.",
+        "duration_minutes": 24,
+        "due_offset_days": null
+      }
+    ],
+    "reviews": []
+  },
+  {
+    "code": "AI-105",
+    "title": "Python for Data Analysis & Visualization",
+    "slug": "python-data-analysis-visualization",
+    "category": "Data Science",
+    "level": "beginner",
+    "instructor": "Prof. Daniel Park",
+    "description": "Clean, aggregate, and visualize real-world datasets using NumPy, Pandas, and modern statistical charts.",
+    "duration_hours": 15,
+    "price": "0.00",
+    "image_url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600",
+    "lessons": [
+      {
+        "order_index": 1,
+        "title": "DataFrames, Filtering & GroupBy",
+        "content": "Pandas DataFrames provide vectorized column operations, missing-value imputation, and SQL-like groupby aggregations.",
+        "duration_minutes": 28,
+        "due_offset_days": null
+      }
+    ],
+    "reviews": []
+  },
+  {
+    "code": "WEB-204",
+    "title": "Modern CSS, Tailwind & Accessible UI Design",
+    "slug": "modern-css-tailwind-accessible-ui",
+    "category": "Web Development",
+    "level": "beginner",
+    "instructor": "Marcus Vance",
+    "description": "Build responsive, keyboard-accessible interfaces with semantic HTML, Grid, Flexbox, and Tailwind utility patterns.",
+    "duration_hours": 11,
+    "price": "19.99",
+    "image_url": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=600",
+    "lessons": [
+      {
+        "order_index": 1,
+        "title": "Typography, Spacing & Grid Systems",
+        "content": "Consistent spacing scales and clear typographic hierarchy make interfaces readable without relying on heavy visual clutter.",
+        "duration_minutes": 22,
+        "due_offset_days": null
+      }
+    ],
+    "reviews": []
+  },
+  {
+    "code": "CLD-305",
+    "title": "Distributed Systems & High-Throughput APIs",
+    "slug": "distributed-systems-high-throughput-apis",
+    "category": "Cloud & DevOps",
+    "level": "advanced",
+    "instructor": "Prof. Elena Chen",
+    "description": "Design resilient microservices with connection pooling, rate limiting, caching, idempotency keys, and observability.",
+    "duration_hours": 20,
+    "price": "54.00",
+    "image_url": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600",
+    "lessons": [
+      {
+        "order_index": 1,
+        "title": "Idempotency & Rate Limiting",
+        "content": "Idempotency keys prevent duplicate charges on network retries, while token-bucket rate limiters protect downstream APIs and LLM endpoints from exhaustion.",
+        "duration_minutes": 35,
+        "due_offset_days": null
+      }
+    ],
+    "reviews": []
+  },
+  {
+    "code": "CS-310",
+    "title": "Software Testing, CI/CD & Quality Engineering",
+    "slug": "software-testing-cicd-quality",
+    "category": "Computer Science",
+    "level": "intermediate",
+    "instructor": "Dr. Tariq Mahmood",
+    "description": "Write fast unit and integration tests with pytest and Vitest, automate linting, and ship zero-regression releases.",
+    "duration_hours": 13,
+    "price": "24.99",
+    "image_url": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=600",
+    "lessons": [
+      {
+        "order_index": 1,
+        "title": "Unit vs. Integration Testing",
+        "content": "Unit tests verify pure functions in isolation; integration tests verify database transactions, auth guards, and API contracts end-to-end.",
+        "duration_minutes": 27,
+        "due_offset_days": null
+      }
+    ],
+    "reviews": []
+  }
+]

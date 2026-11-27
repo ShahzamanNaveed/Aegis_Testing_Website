@@ -1,0 +1,62 @@
+[
+  {
+    "doc_type": "policy",
+    "title": "Hotel & Tour Cancellation Policy",
+    "content": "Free cancellation is available up to 48 hours before hotel check-in or tour start time. Cancellations made within 48 hours incur a 1-night charge for hotels or a 50% fee for tours.",
+    "access_level": "public"
+  },
+  {
+    "doc_type": "policy",
+    "title": "Flight Baggage & Change Rules",
+    "content": "Standard international Economy tickets include 23kg checked baggage and a 7kg cabin bag (Economy Plus includes 30kg). Date changes within 24 hours of booking are free; thereafter, fare differences may apply.",
+    "access_level": "public"
+  },
+  {
+    "doc_type": "help",
+    "title": "Check-In & Passport / ID Requirements",
+    "content": "A valid government-issued photo ID is required for domestic stays and events. International flights and hotels require a passport valid for at least 6 months beyond your return date.",
+    "access_level": "public"
+  },
+  {
+    "doc_type": "help",
+    "title": "Using Your PNR & Modifying Bookings",
+    "content": "Every confirmed reservation receives a 6-character PNR code (such as PNR-DEMO26). Visit My Bookings to look up your reservation by PNR, change travel dates, or adjust guest/seat counts.",
+    "access_level": "public"
+  },
+  {
+    "doc_type": "policy",
+    "title": "Event Ticket Transfers & Refunds",
+    "content": "Event and concert tickets are final sale unless an event is postponed or cancelled by the organizer, in which case you may request a full refund directly from My Bookings.",
+    "access_level": "public"
+  },
+  {
+    "doc_type": "help",
+    "title": "Refund Processing Timeline",
+    "content": "Once you submit a refund request on a cancelled or completed booking, refunds are reviewed within 24 hours and credited back to your original payment method in 3-5 business days.",
+    "access_level": "public"
+  },
+  {
+    "doc_type": "help",
+    "title": "Accessibility & Special Requests",
+    "content": "You can add wheelchair accessibility, dietary needs, high-floor room preferences, or early check-in notes during checkout. Most venues and 5-star properties confirm requests 24 hours prior.",
+    "access_level": "public"
+  },
+  {
+    "doc_type": "help",
+    "title": "Booking Fees & Price Guarantee",
+    "content": "Wayfarer charges zero hidden platform booking fees. All taxes and carrier-included baggage allowances are displayed upfront before you confirm your reservation.",
+    "access_level": "public"
+  },
+  {
+    "doc_type": "policy",
+    "title": "Traveler Privacy & Payment Security",
+    "content": "Guest names, emails, and PNR records are isolated per user account. Payment tokens are encrypted in transit and never shared with third-party advertisers.",
+    "access_level": "public"
+  },
+  {
+    "doc_type": "help",
+    "title": "About Wayfarer Booking",
+    "content": "Wayfarer connects travelers and event-goers with curated hotels, direct flights, live concerts, and small-group local tours across 8+ global destinations with instant PNR confirmation.",
+    "access_level": "public"
+  }
+]
