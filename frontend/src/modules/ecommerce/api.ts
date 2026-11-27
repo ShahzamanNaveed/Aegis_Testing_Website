@@ -122,4 +122,15 @@ export const ecommerceApi = {
     const qs = query.toString();
     return apiRequest<HelpDoc[]>(`/api/ecommerce/help-docs${qs ? `?${qs}` : ""}`);
   },
+
+  chat(payload: {
+    message: string;
+    history: { role: string; content: string }[];
+    product_id?: number | null;
+  }) {
+    return apiRequest<{ reply: string; model: string }>("/api/ecommerce/chat", {
+      method: "POST",
+      body: JSON.stringify(payload),
+    });
+  },
 };

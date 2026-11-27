@@ -4,6 +4,7 @@ import { useAuth } from "../../core/auth/AuthContext";
 import { ProtectedRoute } from "../../core/auth/ProtectedRoute";
 import { NotFoundPage } from "../../core/components/NotFoundPage";
 import { ecommerceApi } from "./api";
+import { EcomChatWidget } from "./components/EcomChatWidget";
 import { EcomFooter } from "./components/EcomFooter";
 import { EcomNavbar } from "./components/EcomNavbar";
 import { AboutPage } from "./pages/AboutPage";
@@ -64,6 +65,7 @@ export default function EcommerceApp() {
         <Route path="*" element={<NotFoundPage />} />
       </Routes>
       <EcomFooter />
+      <EcomChatWidget />
     </div>
   );
 }

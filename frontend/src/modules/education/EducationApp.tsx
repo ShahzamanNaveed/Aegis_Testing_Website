@@ -1,6 +1,7 @@
 import { Route, Routes } from "react-router-dom";
 import { ProtectedRoute } from "../../core/auth/ProtectedRoute";
 import { NotFoundPage } from "../../core/components/NotFoundPage";
+import { EduChatWidget } from "./components/EduChatWidget";
 import { EduFooter } from "./components/EduFooter";
 import { EduNavbar } from "./components/EduNavbar";
 import { CourseCatalogPage } from "./pages/CourseCatalogPage";
@@ -31,6 +32,7 @@ export default function EducationApp() {
         <Route path="*" element={<NotFoundPage />} />
       </Routes>
       <EduFooter />
+      <EduChatWidget />
     </div>
   );
 }

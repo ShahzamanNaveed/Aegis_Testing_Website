@@ -1,6 +1,7 @@
 import { Route, Routes } from "react-router-dom";
 import { ProtectedRoute } from "../../core/auth/ProtectedRoute";
 import { NotFoundPage } from "../../core/components/NotFoundPage";
+import { BookingChatWidget } from "./components/BookingChatWidget";
 import { BookingFooter } from "./components/BookingFooter";
 import { BookingNavbar } from "./components/BookingNavbar";
 import { BookingHelpPage } from "./pages/BookingHelpPage";
@@ -29,6 +30,7 @@ export default function BookingApp() {
         <Route path="*" element={<NotFoundPage />} />
       </Routes>
       <BookingFooter />
+      <BookingChatWidget />
     </div>
   );
 }

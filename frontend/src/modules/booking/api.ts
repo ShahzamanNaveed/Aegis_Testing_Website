@@ -112,4 +112,15 @@ export const bookingApi = {
     const qs = query.toString();
     return apiRequest<BookingHelpDoc[]>(`/api/booking/help-docs${qs ? `?${qs}` : ""}`);
   },
+
+  chat(payload: {
+    message: string;
+    history: { role: string; content: string }[];
+    listing_id?: number | null;
+  }) {
+    return apiRequest<{ reply: string; model: string }>("/api/booking/chat", {
+      method: "POST",
+      body: JSON.stringify(payload),
+    });
+  },
 };

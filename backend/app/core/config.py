@@ -19,9 +19,13 @@ class Settings(BaseSettings):
 
     CORS_ORIGINS: str = "http://localhost:5173,http://127.0.0.1:5173"
 
-    # LLM settings (used in Phase 2)
+    # LLM settings (Phase 2 - Local Ollama per vertical)
     LLM_PROVIDER: str = "ollama"
-    LLM_MODEL: str = "llama3.1"
+    LLM_MODEL: str = "qwen2.5:1.5b"
+    ECOM_LLM_MODEL: str = "qwen2.5:1.5b"
+    BOOKING_LLM_MODEL: str = "qwen2.5:1.5b"
+    EDU_LLM_MODEL: str = "qwen2.5:1.5b"
+    OLLAMA_EMBED_MODEL: str = "nomic-embed-text"
     OLLAMA_BASE_URL: str = "http://localhost:11434"
     OPENAI_API_KEY: str = ""
     GEMINI_API_KEY: str = ""

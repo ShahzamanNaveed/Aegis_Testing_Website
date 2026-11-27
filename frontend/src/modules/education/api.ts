@@ -121,4 +121,16 @@ export const educationApi = {
     const qs = query.toString();
     return apiRequest<EduHelpDoc[]>(`/api/education/help-docs${qs ? `?${qs}` : ""}`);
   },
+
+  chat(payload: {
+    message: string;
+    history: { role: string; content: string }[];
+    course_id?: number | null;
+    include_notes?: boolean;
+  }) {
+    return apiRequest<{ reply: string; model: string }>("/api/education/chat", {
+      method: "POST",
+      body: JSON.stringify(payload),
+    });
+  },
 };
